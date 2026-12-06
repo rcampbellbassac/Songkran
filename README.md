@@ -1,6 +1,6 @@
 # Songkran สงกรานต์
 
-**A free decorative display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.100).**
+**A free decorative display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.110).**
 
 [Try it online](https://rcampbellbassac.github.io/Songkran/) · [Download](https://github.com/rcampbellbassac/Songkran/releases/latest/download/Songkran.zip) · [ລາວ](#ລາວ) · [ไทย](#ไทย) · [ខ្មែរ](#ខ្មែរ)
 
@@ -34,9 +34,9 @@ Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto San
 
 **ຟອນພາດຫົວແບບຕົກແຕ່ງ (Decorative) ຟຣີ ສຳລັບພາສາລາວ, ໄທ, ຂະເໝນ ແລະ ອັງກິດ.**
 
-ຊື່ Songkran (สงกรานต์) ໝາຍເຖິງບຸນປີໃໝ່ສົງການ ເປັນອັກສອນພາດຫົວແບບມີເສັ້ນຊ້ອນທາງໃນທີ່ສົດໃສ. ຕົວອັກສອນຖືກວາດດ້ວຍການຈຳລອງເສັ້ນຊ້ອນທາງໃນ (Inline) ບົນໂຄງສ້າງຟອນ Noto ແບບບາງ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກ Monoton ແລະ Bungee Inline.
+ຊື່ Songkran (สงกรานต์) ໝາຍເຖິງບຸນປີໃໝ່ສົງການ ເປັນອັກສອນພາດຫົວແບບມີເສັ້ນຊ້ອນທາງໃນທີ່ສົດໃສ. ຕົວອັກສອນຖືກແຕ້ມດ້ວຍການຈຳລອງເສັ້ນຊ້ອນທາງໃນ (Inline) ເທິງໂຄງສ້າງຟອນ Noto ແບບບາງ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກ Monoton ແລະ Bungee Inline.
 
-> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ຟອຍທາສີ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
+> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ພູ່ກັນ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
 
 1. ດາວໂຫຼດໄຟລ໌ zip ຈາກລຸ້ນຫຼ້າສຸດ.
 2. ແຕກໄຟລ໌ zip ແລ້ວເປີດໄຟລ໌ TTF.
